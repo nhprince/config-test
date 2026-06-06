@@ -1,0 +1,32 @@
+name: config-test
+type: blog
+created: 2026-06-06T19:55:53.597Z
+stack:
+  frontend: nextjs
+  backend: hono-workers
+  database: d1
+  auth: clerk
+cloudflare:
+  account_id: ""
+  pages:
+    project: config-test
+    url: https://config-test-xxx.pages.dev
+  worker:
+    name: config-test
+    url: https://config-test.workers.dev
+  d1:
+    database_id: YOUR_D1_DATABASE_ID
+    database_name: config-test-db
+  kv:
+    namespace_id: YOUR_KV_NAMESPACE_ID
+github:
+  repo: nhprince/config-test
+  branch: main
+secrets: []
+modules:
+  - cms
+  - email
+environments:
+  production:
+    frontend_url: https://config-test-xxx.pages.dev
+    backend_url: https://config-test.workers.dev
